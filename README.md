@@ -93,10 +93,18 @@ Heart Disease Dataset (UCI Machine Learning Repository): 303 об'єкти, 13 �
 - SVM (Linear та RBF).
 
 ## Порівняння за крос-валідацією
-*(Вставте сюди рядки з вашої таблиці `cv_model_comparison.csv`)*
+Модель,Найкращі параметри,CV F1,CV F1 std,CV Recall,CV ROC AUC,Час (с)
+Logistic Regression,"penalty=l2, C=10",0.8363,0.0127,0.8016,0.9002,0.441
+SVM,"{'C': 10, 'gamma': 0.01, 'kernel': 'rbf'}",0.827,0.033,0.783,0.8968,0.433
+k-NN,"k=3, metric=manhattan",0.8175,0.0304,0.7917,0.8768,0.378
+LDA,default,0.8128,0.0257,0.7656,0.8993,0.485
+QDA,reg_param=0.1,0.7962,0.0271,0.7743,0.868,0.339
+GaussianNB,default,0.7495,0.0215,0.8458,0.8773,0.423
 
 ## Фінальна модель і test-результат
-*(Вкажіть назву фінальної моделі, її параметри, `Test F1` та `Test ROC AUC` із `final_test_metrics.csv`)*
+Фінальна модель,Test Accuracy,Test Precision,Test Recall,Test F1,Test ROC AUC
+Logistic Regression,0.8689,0.8333,0.8929,0.8621,0.9621
+
 
 ## Запуск
 Відкрити `notebooks/PR04_Oleinikova_A.ipynb` у Google Colab і послідовно виконати всі комірки.
